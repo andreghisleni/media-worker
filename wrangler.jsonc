@@ -9,6 +9,16 @@
 	"compatibility_date": "2025-12-10",
 	"observability": {
 		"enabled": true
+	},
+	"r2_buckets": [
+		{
+			"binding": "MY_BUCKET",
+			"bucket_name": "nome-do-seu-bucket-r2"
+		}
+	],
+	"vars": {
+		"CLOUDFLARE_ACCOUNT_ID": "a72a6f120019167e519d34db3c3c75b5",
+		"API_SECRET": "sua_senha_secreta_aqui"
 	}
 	/**
 	 * Smart Placement
