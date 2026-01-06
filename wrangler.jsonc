@@ -13,12 +13,13 @@
 	"r2_buckets": [
 		{
 			"binding": "MY_BUCKET",
-			"bucket_name": "nome-do-seu-bucket-r2"
+			"bucket_name": "whatsapp-cloud-api-docs-r2",
+			"remote": true
 		}
 	],
 	"vars": {
 		"CLOUDFLARE_ACCOUNT_ID": "a72a6f120019167e519d34db3c3c75b5",
-		"API_SECRET": "sua_senha_secreta_aqui"
+		// "API_SECRET": "sua_senha_secreta_aqui"
 	}
 	/**
 	 * Smart Placement
